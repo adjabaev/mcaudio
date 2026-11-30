@@ -230,3 +230,10 @@ tools/test_server.sh out/x/mcaudio_x_datapack.zip x   # loads the pack in a thro
 
 `samples/` holds short test inputs: `melody.wav` and `song.wav` (synthetic) and
 `voice.aiff` (macOS `say`).
+
+## License
+
+MIT, see [LICENSE](LICENSE). This covers the code only: the Minecraft sounds
+belong to Mojang. They are read from your own game install or Mojang's servers
+and are never included in this repository; the datapacks only reference them
+by name, but `preview.wav` contains them, so do not redistribute previews.

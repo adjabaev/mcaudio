@@ -3,6 +3,7 @@ name = "mcaudio"
 version = "0.2.0"
 edition = "2024"
 description = "Rebuild any audio out of vanilla Minecraft sounds, as a datapack"
+license = "MIT"
 publish = false
 
 [dependencies]
